@@ -9,7 +9,7 @@ Chubby on veebileht, mis tutvustab erinevaid treeningtüüpe: kardio, venitus ja
 
 ***
 # Kasutatud keeled
-Veebilehe koostamisel kasutati [HTML](https://en.wikipedia.org/wiki/HTML)-i, [CSS](https://en.wikipedia.org/wiki/CSS)-i ja [Javascript](https://en.wikipedia.org/wiki/JavaScript)-i. HTML on projekti alustalaks, kujundamiseks kasutati CSS-i ja avalehele anti Javascriptiga teksti animatsioon.
+Veebilehe koostamisel kasutati [HTML](https://en.wikipedia.org/wiki/HTML)-i, [CSS](https://en.wikipedia.org/wiki/CSS)-i ja [Javascript](https://en.wikipedia.org/wiki/JavaScript)-i. HTML on projekti alustalaks, kujundamiseks kasutati CSS-i ja Javascriptiga anti avalehele teksti animatsioon.
 
 ## Erinevate keelte osakaal
 
