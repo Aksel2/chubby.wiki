@@ -3,6 +3,8 @@
 1. [Mis on Chubby?](#Mis-on-Chubby)
 2. [Kasutatud keeled](#Kasutatud-keeled)
     1. [Erinevate keelte osakaal](#Erinevate-keelte-osakaal)
+3. [Chubby meeskond](#Chubby-meeskond)
+
 
 # Mis on Chubby?
 Chubby on veebileht, mis Valmis Tartu Ülikooli aine Sissejuhatus erialasse (LTAT.03.002) veebilehe projekti raames. 
@@ -21,3 +23,10 @@ Veebilehe koostamisel kasutati [HTML](https://en.wikipedia.org/wiki/HTML)-i, [CS
 | <img src="https://cdn.pixabay.com/photo/2017/08/05/11/16/logo-2582747_960_720.png" width="80">           | 21.1%   |
 |<img src="https://cdn.pixabay.com/photo/2015/04/23/17/41/javascript-736400_960_720.png" width="80">       | 4.4%   |
 
+***
+
+# Chubby meeskond
+Meie meeskonnas on kolm Tartu Ülikooli üliõpilast:
+* Veronika Kukk
+* Karolina Samasev
+* Aksel Õim
