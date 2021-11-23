@@ -2,8 +2,9 @@
 
 1. [Mis on Chubby?](#Mis-on-Chubby)
 2. [Kasutatud keeled](#Kasutatud-keeled)
-    1. [Erinevate keelte osakaal](#Erinevate-keelte-osakaal)
+    * [Erinevate keelte osakaal](#Erinevate-keelte-osakaal)
 3. [Chubby meeskond](#Chubby-meeskond)
+    * [Tööjaotus](#Tööjaotus)
 
 
 # Mis on Chubby?
