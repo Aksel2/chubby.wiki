@@ -1,2 +1,3 @@
 **A Chubby Original Production**
-[Link](https://www.cs.ut.ee/et)
+
+[ATI](https://www.cs.ut.ee/et) | [UT](https://www.ut.ee/et)
