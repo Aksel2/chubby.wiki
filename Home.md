@@ -5,7 +5,7 @@
     1. [Erinevate keelte osakaal](#Erinevate-keelte-osakaal)
 
 # Mis on Chubby?
-Chubby on veebileht, mis Valmis Tartu Ülikooli  Sissejuhatus erialasse (LTAT.03.002) aine veebilehe projekti raames. 
+Chubby on veebileht, mis Valmis Tartu Ülikooli aine Sissejuhatus erialasse (LTAT.03.002) veebilehe projekti raames. 
 
 Chubby tutvustab erinevaid treeningtüüpe: kardio, venitus ja jõutreening. Tuuakse välja kõige levinumaid treeningtüüpide harjutused ning antakse informatsiooni söögi kohta, mis soovitud treeninguga kokku sobib ja tutvustatakse mõnda reptsepti, mida lugeja ise kodus saab järgi proovida.
 
