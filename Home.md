@@ -30,3 +30,9 @@ Meie meeskonnas on kolm Tartu Ülikooli üliõpilast:
 * Veronika Kukk
 * Karolina Samasev
 * Aksel Õim
+## Tööjaotus
+Chubbyis on meeskonnatöö tähtsal kohal ja igal ühel oli tähtis osa selle veebilehe tekkimisel.
+
+    Veronika koostas "Jõutreeningu" vahelehe ning HTML-i ja CSS-i alused.
+    Karolina tegeles "Venitus" vahelehega ja Javascriptiga.
+    Aksel tegeles "Kardio" vahelehega, Gitiga ja veebilehe üleslaadimisega.
