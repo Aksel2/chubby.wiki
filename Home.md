@@ -11,7 +11,7 @@ Chubby tutvustab erinevaid treeningtüüpe: kardio, venitus ja jõutreening. Tuu
 
 ***
 # Kasutatud keeled
-Veebilehe koostamisel kasutati [HTML](https://en.wikipedia.org/wiki/HTML)-i, [CSS](https://en.wikipedia.org/wiki/CSS)-i ja [Javascript](https://en.wikipedia.org/wiki/JavaScript)-i. HTML on projekti alustalaks, millega lisati leheküljele videod ja pildid. Kujundamiseks kasutati CSS-i, millega muudeti veebilehe teksti paigutust ja kujundust. Javascripti kasutati, et anda avalehele teksti animatsioon. 
+Veebilehe koostamisel kasutati [HTML](https://en.wikipedia.org/wiki/HTML)-i, [CSS](https://en.wikipedia.org/wiki/CSS)-i ja [Javascript](https://en.wikipedia.org/wiki/JavaScript)-i. HTML on projekti alustalaks, sellega lisati leheküljele tekst, videod ja osad pildid. Kujundamiseks kasutati CSS-i, millega muudeti veebilehe teksti paigutust, lisati pilte ja kujundati üldist veebilehe välja nägemist. Javascripti kasutati, et anda avalehele teksti animatsioon. 
 
 ## Erinevate keelte osakaal
 
