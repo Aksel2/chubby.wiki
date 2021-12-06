@@ -20,8 +20,8 @@ Veebilehe koostamisel kasutati [HTML](https://en.wikipedia.org/wiki/HTML)-i, [CS
 
 |   Keel        | Osakaal       |
 | ------------- | ------------- |
-| <img src="https://cdn.pixabay.com/photo/2017/08/05/11/16/logo-2582748_960_720.png"  width="80">          | 70.2%   |
-| <img src="https://cdn.pixabay.com/photo/2017/08/05/11/16/logo-2582747_960_720.png" width="80">           | 22.9%   |
+| <img src="https://cdn.pixabay.com/photo/2017/08/05/11/16/logo-2582748_960_720.png"  width="80">          | 70.7%   |
+| <img src="https://cdn.pixabay.com/photo/2017/08/05/11/16/logo-2582747_960_720.png" width="80">           | 22.4%   |
 |<img src="https://cdn.pixabay.com/photo/2015/04/23/17/41/javascript-736400_960_720.png" width="80">       | 6.9%   |
 
 ***
